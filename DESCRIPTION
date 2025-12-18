@@ -1,0 +1,23 @@
+Package: ClinicalStudyWorkflow
+Title: End-to-End Clinical Study Workflow
+Version: 0.1.0
+Authors@R: 
+    person("Kalyani", "Pande", , "kalyani.pande@stonybrook.edu", role = c("aut", "cre"))
+Description: A comprehensive R workflow for clinical study data. 
+    Designed for data ingestion, cleaning, analysis, and reporting pipelines 
+    processing 7 clinical data types with emphasis on reusable, well-documented code.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.2.3
+Imports: 
+    dplyr,
+    tidyr,
+    readr,
+    rmarkdown,
+    ggplot2,
+    knitr
+Suggests: 
+    testthat,
+    covr

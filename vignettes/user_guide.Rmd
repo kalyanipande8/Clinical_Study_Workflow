@@ -1,0 +1,55 @@
+---
+title: "User Guide: Clinical Study Workflow"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{User Guide: Clinical Study Workflow}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+## Introduction
+
+This package provides a comprehensive workflow for processing clinical study data. It covers ingestion, cleaning, analysis, and reporting.
+
+## Workflow Steps
+
+### 1. Data Ingestion
+
+Use `ingest_clinical_data()` to load data.
+
+```{r eval=FALSE}
+library(ClinicalStudyWorkflow)
+data <- ingest_clinical_data("path/to/data")
+```
+
+### 2. Data Cleaning
+
+Use `clean_clinical_data()` to standardize and clean the datasets.
+
+```{r eval=FALSE}
+clean_data <- clean_clinical_data(data)
+```
+
+### 3. Analysis
+
+Perform analysis using `analyze_efficacy()` and `analyze_safety()`.
+
+```{r eval=FALSE}
+efficacy_results <- analyze_efficacy(clean_data)
+safety_results <- analyze_safety(clean_data)
+```
+
+### 4. Reporting
+
+Generate a report using `generate_study_report()`.
+
+```{r eval=FALSE}
+generate_study_report(efficacy_results)
+```
